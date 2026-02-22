@@ -1,0 +1,1023 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#1a1410">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Liquidador El Santuario">
+<meta name="mobile-web-app-capable" content="yes">
+<link rel="icon" type="image/png" href="data:image/png;base64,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">
+<link rel="apple-touch-icon" href="data:image/png;base64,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">
+<link rel="manifest" href="manifest.json">
+<title>Liquidador Licencias Urbanísticas — El Santuario</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<!-- Librerías para exportar -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/docx/8.5.0/docx.umd.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+<style>
+/* ─── VARIABLES ─── */
+:root{--ink:#1a1410;--paper:#f5f0e8;--gold:#c9a84c;--gold-light:#e8d5a3;--rust:#8b3a2a;--cream:#faf7f0;--border:#d4c9b0;--shadow:rgba(26,20,16,.12);}
+*{box-sizing:border-box;margin:0;padding:0;}
+body{background:var(--paper);color:var(--ink);font-family:'IBM Plex Sans',sans-serif;min-height:100vh;background-image:radial-gradient(ellipse at 10% 20%,rgba(201,168,76,.08) 0%,transparent 50%),radial-gradient(ellipse at 90% 80%,rgba(139,58,42,.06) 0%,transparent 50%);}
+
+/* ─── HEADER APP ─── */
+header{background:var(--ink);color:var(--paper);padding:1.8rem 2.5rem 1.4rem;position:relative;overflow:hidden;}
+header::before{content:'';position:absolute;inset:0;background:repeating-linear-gradient(90deg,transparent,transparent 60px,rgba(201,168,76,.04) 60px,rgba(201,168,76,.04) 61px);}
+.header-inner{max-width:980px;margin:0 auto;position:relative;}
+.municipio-label{font-family:'IBM Plex Mono',monospace;font-size:.63rem;letter-spacing:.25em;color:var(--gold);text-transform:uppercase;margin-bottom:.4rem;}
+h1{font-family:'Playfair Display',serif;font-size:clamp(1.5rem,3.5vw,2.2rem);font-weight:900;line-height:1.15;margin-bottom:.35rem;}
+.header-sub{font-size:.76rem;color:rgba(245,240,232,.5);font-family:'IBM Plex Mono',monospace;letter-spacing:.05em;}
+.gold-bar{width:100%;height:3px;background:linear-gradient(90deg,var(--gold),var(--gold-light),var(--gold));}
+
+/* ─── MAIN ─── */
+main{max-width:980px;margin:0 auto;padding:2rem 1.5rem 4rem;}
+
+/* ─── CONFIG PANEL ─── */
+.config-panel{background:var(--ink);color:var(--paper);border-radius:4px;padding:1.1rem 1.5rem;margin-bottom:1.4rem;display:flex;align-items:flex-end;gap:1.8rem;flex-wrap:wrap;}
+.config-panel label{font-family:'IBM Plex Mono',monospace;font-size:.66rem;letter-spacing:.12em;color:var(--gold);text-transform:uppercase;display:block;margin-bottom:.28rem;}
+.config-panel input{background:rgba(245,240,232,.08);border:1px solid rgba(201,168,76,.4);color:var(--paper);font-family:'IBM Plex Mono',monospace;font-size:.92rem;padding:.38rem .65rem;border-radius:2px;width:150px;}
+.config-panel input:focus{outline:none;border-color:var(--gold);}
+.config-info{font-size:.7rem;color:rgba(245,240,232,.4);font-style:italic;align-self:center;}
+
+/* ─── TITULAR ─── */
+.titular-panel{background:var(--cream);border:1px solid var(--border);border-radius:4px;padding:1.2rem 1.5rem;margin-bottom:1.4rem;box-shadow:0 2px 8px var(--shadow);}
+.titular-title{font-family:'IBM Plex Mono',monospace;font-size:.66rem;letter-spacing:.18em;text-transform:uppercase;color:var(--rust);margin-bottom:.85rem;font-weight:500;}
+.titular-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(195px,1fr));gap:.85rem;}
+
+/* ─── TABS ─── */
+.tabs{display:flex;gap:0;margin-bottom:0;flex-wrap:wrap;}
+.tab-btn{background:transparent;border:1px solid var(--border);border-bottom:none;color:rgba(26,20,16,.5);font-family:'IBM Plex Mono',monospace;font-size:.64rem;letter-spacing:.06em;text-transform:uppercase;padding:.55rem .85rem;cursor:pointer;transition:all .2s;margin-right:-1px;position:relative;}
+.tab-btn:hover{color:var(--ink);background:var(--cream);}
+.tab-btn.active{background:var(--cream);color:var(--ink);font-weight:500;border-bottom:2px solid var(--cream);z-index:2;}
+
+/* ─── CARDS ─── */
+.card{background:var(--cream);border:1px solid var(--border);border-radius:0 4px 4px 4px;padding:1.7rem;margin-bottom:1.5rem;box-shadow:0 2px 12px var(--shadow);display:none;}
+.card.active{display:block;animation:fadeIn .25s ease;}
+@keyframes fadeIn{from{opacity:0;transform:translateY(5px);}to{opacity:1;transform:translateY(0);}}
+.card-title{font-family:'Playfair Display',serif;font-size:1.02rem;font-weight:700;margin-bottom:1.1rem;padding-bottom:.65rem;border-bottom:1px solid var(--border);display:flex;align-items:center;gap:.55rem;}
+.card-title .dot{width:8px;height:8px;background:var(--gold);border-radius:50%;flex-shrink:0;}
+.section-sep{height:1px;background:var(--border);margin:1.1rem 0;}
+.sub-title{font-family:'IBM Plex Mono',monospace;font-size:.65rem;letter-spacing:.14em;text-transform:uppercase;color:var(--rust);margin-bottom:.75rem;margin-top:.15rem;}
+
+/* ─── FORM ─── */
+.form-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(185px,1fr));gap:.85rem;margin-bottom:.9rem;}
+.field{display:flex;flex-direction:column;gap:.3rem;}
+.field label{font-family:'IBM Plex Mono',monospace;font-size:.63rem;letter-spacing:.11em;color:rgba(26,20,16,.52);text-transform:uppercase;}
+.field input,.field select{background:#fff;border:1px solid var(--border);color:var(--ink);font-family:'IBM Plex Sans',sans-serif;font-size:.88rem;padding:.45rem .65rem;border-radius:3px;transition:border-color .2s,box-shadow .2s;width:100%;}
+.field input:focus,.field select:focus{outline:none;border-color:var(--gold);box-shadow:0 0 0 3px rgba(201,168,76,.12);}
+.checkbox-field{display:flex;align-items:center;gap:.45rem;margin:.35rem 0;}
+.checkbox-field input[type=checkbox]{width:15px;height:15px;accent-color:var(--gold);cursor:pointer;}
+.checkbox-field label{font-size:.8rem;cursor:pointer;}
+
+/* ─── BOTONES ─── */
+.btn-calcular{background:var(--ink);color:var(--paper);border:none;font-family:'IBM Plex Mono',monospace;font-size:.73rem;letter-spacing:.14em;text-transform:uppercase;padding:.68rem 1.7rem;border-radius:2px;cursor:pointer;transition:background .2s,transform .1s;margin-top:.25rem;}
+.btn-calcular:hover{background:var(--rust);}
+.btn-calcular:active{transform:scale(.98);}
+.export-group{display:none;gap:.6rem;margin-top:.9rem;flex-wrap:wrap;}
+.export-group.visible{display:flex;}
+.btn-exportar{background:var(--gold);color:var(--ink);border:none;font-family:'IBM Plex Mono',monospace;font-size:.73rem;letter-spacing:.11em;text-transform:uppercase;padding:.75rem 1.4rem;border-radius:2px;cursor:pointer;transition:background .2s;font-weight:600;}
+.btn-exportar:hover{background:var(--gold-light);}
+.btn-exp-word{background:#1a5276;color:#fff;border:none;font-family:'IBM Plex Mono',monospace;font-size:.73rem;letter-spacing:.11em;text-transform:uppercase;padding:.75rem 1.4rem;border-radius:2px;cursor:pointer;transition:background .2s;font-weight:600;}
+.btn-exp-word:hover{background:#21618c;}
+.btn-exp-pdf{background:#7b241c;color:#fff;border:none;font-family:'IBM Plex Mono',monospace;font-size:.73rem;letter-spacing:.11em;text-transform:uppercase;padding:.75rem 1.4rem;border-radius:2px;cursor:pointer;transition:background .2s;font-weight:600;}
+.btn-exp-pdf:hover{background:#922b21;}
+
+/* ─── RESULTADO ─── */
+.resultado{margin-top:1.4rem;display:none;animation:fadeIn .3s ease;}
+.resultado.visible{display:block;}
+.resultado-header{font-family:'IBM Plex Mono',monospace;font-size:.61rem;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);margin-bottom:.45rem;}
+.resultado-box{background:var(--ink);color:var(--paper);border-radius:4px;padding:1.1rem 1.4rem;}
+.resultado-items{list-style:none;}
+.resultado-items li{display:flex;justify-content:space-between;align-items:baseline;padding:.3rem 0;border-bottom:1px solid rgba(245,240,232,.08);font-size:.82rem;}
+.resultado-items li:last-child{border-bottom:none;}
+.resultado-items .label{color:rgba(245,240,232,.56);font-size:.75rem;}
+.resultado-items .val{font-family:'IBM Plex Mono',monospace;font-weight:500;}
+.sep-row{border-top:1px solid rgba(201,168,76,.22)!important;padding-top:.45rem!important;}
+.stamp-row .label{color:#e8c97a!important;}
+.stamp-row .val{color:#e8c97a!important;}
+.total-row{border-top:1px solid var(--gold)!important;margin-top:.35rem;}
+.total-row .label{color:var(--gold)!important;font-weight:500!important;}
+.total-row .val{color:var(--gold)!important;font-size:1.04rem!important;font-weight:700!important;}
+.descuento-row .label{color:#f08080!important;}
+.descuento-row .val{color:#f08080!important;}
+.nota{font-size:.68rem;color:rgba(245,240,232,.33);margin-top:.75rem;font-style:italic;font-family:'IBM Plex Mono',monospace;}
+
+footer{text-align:center;font-family:'IBM Plex Mono',monospace;font-size:.61rem;color:rgba(26,20,16,.28);padding:2rem 1rem;letter-spacing:.08em;}
+
+/* ─── PLANTILLA IMPRESIÓN ─── */
+#print-template{display:none;}
+
+@media print{
+  body>*{display:none!important;}
+  #print-template{display:block!important;}
+
+  /* ── PÁGINA 1: LIQUIDACIÓN ── */
+  .pag1, .pag2{font-family:Arial,sans-serif;font-size:9.5pt;color:#000;padding:12mm 14mm;}
+  .pag2{page-break-before:always;}
+
+  /* CABECERA F-CU 033 */
+  .membrete{width:100%;border-collapse:collapse;margin-bottom:8px;}
+  .membrete td{border:1.5px solid #000;vertical-align:middle;padding:4px 7px;}
+  .logo-cell{width:95px;text-align:center;vertical-align:middle;}
+  .logo-escudo{font-size:34pt;line-height:1;}
+  .logo-text{font-size:6.5pt;font-weight:bold;line-height:1.4;margin-top:2px;}
+  .titulo-cell{text-align:center;font-weight:bold;font-size:9.5pt;line-height:1.7;padding:6px 10px;}
+  .codigo-cell{width:135px;font-size:8pt;line-height:1.8;padding:3px 8px;}
+
+  /* DATOS GENERALES */
+  .dato-box{border:1px solid #000;padding:4px 8px;margin-bottom:5px;font-size:9pt;}
+  .dato-box b{font-weight:bold;}
+
+  /* TABLAS LIQUIDACIÓN */
+  .liq-section-title{font-weight:bold;font-size:9pt;margin:7px 0 3px;text-decoration:underline;}
+  .liq-item-desc{border:1px solid #000;padding:4px 7px;font-size:8.5pt;background:#f0f0f0;margin-bottom:1px;}
+  .liq-item-calc{width:100%;border-collapse:collapse;margin-bottom:6px;}
+  .liq-item-calc td{border:1px solid #000;padding:3px 6px;font-size:9pt;text-align:center;}
+  .liq-item-calc td:first-child{text-align:left;}
+  .liq-item-calc td:last-child{font-weight:bold;text-align:right;}
+
+  .stamp-section{border:1px solid #000;padding:4px 7px;margin:6px 0;font-size:9pt;}
+  .stamp-calc{width:100%;border-collapse:collapse;margin-top:3px;}
+  .stamp-calc td{border:1px solid #000;padding:3px 5px;text-align:center;font-size:9pt;}
+  .stamp-calc td:last-child{font-weight:bold;}
+
+  /* RESUMEN FINAL */
+  .resumen{width:100%;border-collapse:collapse;margin-top:7px;}
+  .resumen td{border:1px solid #000;padding:3px 8px;font-size:9pt;}
+  .resumen .desc-col{width:70%;text-align:right;padding-right:12px;}
+  .resumen .val-col{text-align:right;font-weight:bold;width:30%;}
+  .resumen .bg-blue{background:#dbe5f1;font-weight:bold;}
+  .resumen .bg-total{background:#1a1410;color:#fff;font-weight:bold;font-size:10pt;}
+
+  /* FIRMA P1 */
+  .firma-p1{margin-top:18px;font-size:9pt;}
+
+  /* ── PÁGINA 2: CUENTA DE COBRO ── */
+  .p2-outer{border:2.5px solid #000;padding:18px 22px;max-width:480px;margin:0 auto;}
+  .p2-logo{text-align:center;margin-bottom:8px;}
+  .p2-logo-esc{font-size:42pt;line-height:1;}
+  .p2-logo-text{font-size:8.5pt;font-weight:bold;line-height:1.5;}
+  .p2-admon{text-align:center;font-weight:bold;font-size:11pt;line-height:1.8;margin-bottom:10px;}
+  .p2-tipo-lic{text-align:center;font-weight:bold;font-size:10.5pt;text-decoration:underline;margin-bottom:6px;}
+  .p2-cuenta{text-align:center;font-weight:bold;font-size:10pt;margin-bottom:14px;}
+  .p2-body{font-size:9.5pt;line-height:1.9;margin-bottom:10px;}
+  .p2-body .center{text-align:center;font-weight:bold;}
+  .p2-debe{text-align:center;font-weight:bold;margin:8px 0;}
+  .p2-muni{text-align:center;margin:4px 0;font-weight:bold;font-size:9.5pt;}
+  .p2-valor-num{text-align:center;font-weight:bold;font-size:11pt;margin:10px 0 4px;}
+  .p2-valor-letras{text-align:center;font-size:9pt;margin-bottom:12px;}
+  .p2-conceptos{width:100%;border-collapse:collapse;margin:8px 0;}
+  .p2-conceptos td{padding:3px 6px;font-size:9.5pt;}
+  .p2-conceptos td:last-child{text-align:right;font-weight:bold;}
+  .p2-firma{margin-top:18px;font-size:9pt;font-weight:bold;}
+  .p2-valid{font-size:8.5pt;margin-top:3px;}
+
+  .footer-code{text-align:center;font-size:7.5pt;color:#555;margin-top:14px;border-top:1px solid #ccc;padding-top:4px;}
+}
+
+@media(max-width:600px){
+  .config-panel{flex-direction:column;gap:1rem;}
+  .config-panel input{width:100%;}
+  .form-grid{grid-template-columns:1fr;}
+  .tab-btn{font-size:.58rem;padding:.48rem .55rem;}
+  .titular-grid{grid-template-columns:1fr;}
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="header-inner">
+    <div class="municipio-label">Municipio de El Santuario · Antioquia · Secretaría de Planeación y Vivienda</div>
+    <h1>Liquidador de Licencias Urbanísticas</h1>
+    <div class="header-sub">Acuerdo N° 08 / 2016 · Acuerdo N° 025 / 2015 · Formato F-CU 033 V.0.0</div>
+  </div>
+</header>
+<div class="gold-bar"></div>
+
+<main>
+  <!-- ── SALARIOS ── -->
+  <div class="config-panel">
+    <div><label>SMMLV vigente ($)</label><input type="number" id="smmlv" value="1423500" step="1000"></div>
+    <div><label>SMDLV vigente ($)</label><input type="number" id="smdlv" value="47450" step="100"></div>
+    <div><label>Pago por radicación ($)</label><input type="number" id="pago_rad_monto" value="712000" step="1000"></div>
+    <div class="config-info">Actualice los valores cada año antes de liquidar.</div>
+  </div>
+
+  <!-- ── TITULAR ── -->
+  <div class="titular-panel">
+    <div class="titular-title">▸ Datos del Titular de la Licencia</div>
+    <div class="titular-grid">
+      <div class="field"><label>Nombre completo / Razón Social</label><input type="text" id="t_nombre" placeholder="Ej. Juan Pérez Gómez"></div>
+      <div class="field"><label>Cédula / NIT</label><input type="text" id="t_cedula" placeholder="Ej. 70.695.704"></div>
+      <div class="field"><label>Dirección del predio</label><input type="text" id="t_direccion" placeholder="Ej. Calle 10 # 5-23"></div>
+      <div class="field"><label>Barrio / Vereda</label><input type="text" id="t_barrio" placeholder="Ej. La Primavera"></div>
+      <div class="field"><label>N° Radicado / Expediente</label><input type="text" id="t_radicado" placeholder="Ej. 185-2025"></div>
+      <div class="field"><label>Fecha de liquidación</label><input type="date" id="t_fecha"></div>
+      <div class="field"><label>Tipo de licencia</label>
+        <select id="t_tipo_lic">
+          <option>Licencia de Construcción Urbana</option>
+          <option>Licencia de Construcción Rural</option>
+          <option>Licencia de Urbanización</option>
+          <option>Licencia de Parcelación</option>
+          <option>Licencia de Subdivisión</option>
+          <option>Reconocimiento de Construcción</option>
+          <option>Otro</option>
+        </select>
+      </div>
+      <div class="field"><label>Modalidad / Descripción</label><input type="text" id="t_modalidad" placeholder="Ej. Vivienda Multifamiliar"></div>
+      <div class="field"><label>Secretario(a) de Planeación</label><input type="text" id="t_secretario" placeholder="Ej. Sair Alzate Zuluaga"></div>
+    </div>
+  </div>
+
+  <!-- ── TABS ── -->
+  <div class="tabs">
+    <button class="tab-btn active" onclick="showTab('construccion',this)">Lic. Construcción</button>
+    <button class="tab-btn" onclick="showTab('subdivision',this)">Lic. Subdivisión</button>
+    <button class="tab-btn" onclick="showTab('urbanismo',this)">Lic. Urbanismo</button>
+    <button class="tab-btn" onclick="showTab('hilos',this)">Hilos / Nomenclatura</button>
+    <button class="tab-btn" onclick="showTab('tierra',this)">Mov. de Tierra</button>
+    <button class="tab-btn" onclick="showTab('ph',this)">Prop. Horizontal</button>
+    <button class="tab-btn" onclick="showTab('vias',this)">Ocupación Vías</button>
+  </div>
+
+  <!-- ═══ CONSTRUCCIÓN ═══ -->
+  <div id="tab-construccion" class="card active">
+    <div class="card-title"><span class="dot"></span>Licencia de Construcción (Art. 100-2)</div>
+
+    <div class="sub-title">A. Residencial Urbano</div>
+    <div class="form-grid">
+      <div class="field"><label>Estrato / Uso</label>
+        <select id="estrato">
+          <option value="">— Seleccione —</option>
+          <option value="1">Estrato 1</option><option value="2">Estrato 2</option>
+          <option value="3">Estrato 3</option><option value="456">Estrato 4, 5 ó 6</option>
+          <option value="inst">Institucional</option><option value="rec">Recreacional</option>
+          <option value="edu">Educativo / Religioso</option>
+        </select>
+      </div>
+      <div class="field"><label>Área a construir (m²)</label><input type="number" id="area_urb" placeholder="ej. 576" min="0"></div>
+    </div>
+    <div class="checkbox-field"><input type="checkbox" id="rad_urb"><label for="rad_urb">¿Ya realizó pago por radicación? (se descuenta del total)</label></div>
+    <button class="btn-calcular" onclick="calcUrbanResidencial()">▶ Calcular</button>
+    <div id="res_urb" class="resultado"></div>
+    <div id="expgrp_urb" class="export-group">
+      <button class="btn-exportar" onclick="exportar('urb')">🖨 Imprimir</button>
+      <button class="btn-exp-word" onclick="exportarWord('urb')">📄 Exportar Word</button>
+      <button class="btn-exp-pdf" onclick="exportarPDF('urb')">📑 Exportar PDF</button>
+    </div>
+
+    <div class="section-sep"></div>
+    <div class="sub-title">B. Residencial Rural Campesino</div>
+    <div class="form-grid"><div class="field"><label>Área (m²)</label><input type="number" id="area_camp" placeholder="ej. 85" min="0"></div></div>
+    <div class="checkbox-field"><input type="checkbox" id="rad_camp"><label for="rad_camp">¿Ya realizó pago por radicación?</label></div>
+    <button class="btn-calcular" onclick="calcRuralCampesino()">▶ Calcular</button>
+    <div id="res_camp" class="resultado"></div>
+    <div id="expgrp_camp" class="export-group">
+      <button class="btn-exportar" onclick="exportar('camp')">🖨 Imprimir</button>
+      <button class="btn-exp-word" onclick="exportarWord('camp')">📄 Exportar Word</button>
+      <button class="btn-exp-pdf" onclick="exportarPDF('camp')">📑 Exportar PDF</button>
+    </div>
+
+    <div class="section-sep"></div>
+    <div class="sub-title">C. Residencial Rural Campestre</div>
+    <div class="form-grid">
+      <div class="field"><label>Área (m²)</label><input type="number" id="area_campe" placeholder="ej. 200" min="0"></div>
+      <div class="field"><label>¿Condominio Rural?</label><select id="condom"><option value="no">No</option><option value="si">Sí (×0.75)</option></select></div>
+    </div>
+    <div class="checkbox-field"><input type="checkbox" id="rad_campe"><label for="rad_campe">¿Ya realizó pago por radicación?</label></div>
+    <button class="btn-calcular" onclick="calcRuralCampestre()">▶ Calcular</button>
+    <div id="res_campe" class="resultado"></div>
+    <div id="expgrp_campe" class="export-group">
+      <button class="btn-exportar" onclick="exportar('campe')">🖨 Imprimir</button>
+      <button class="btn-exp-word" onclick="exportarWord('campe')">📄 Exportar Word</button>
+      <button class="btn-exp-pdf" onclick="exportarPDF('campe')">📑 Exportar PDF</button>
+    </div>
+
+    <div class="section-sep"></div>
+    <div class="sub-title">E/F/G. Agro-industrial / Comercial / Industrial</div>
+    <div class="form-grid">
+      <div class="field"><label>Tipo</label>
+        <select id="tipo_esp">
+          <option value="establo_100">Establos/Galpones ≤100m²</option>
+          <option value="establo_101">Establos/Galpones >100m²</option>
+          <option value="cab_25">Caballerizas ≤25m²</option>
+          <option value="cab_mas">Caballerizas >25m²</option>
+          <option value="comercial">Comercial / Servicios / Bodegas</option>
+          <option value="industrial">Industrial</option>
+        </select>
+      </div>
+      <div class="field"><label>Área (m²)</label><input type="number" id="area_esp" placeholder="ej. 108" min="0"></div>
+    </div>
+    <div class="checkbox-field"><input type="checkbox" id="rad_esp"><label for="rad_esp">¿Ya realizó pago por radicación?</label></div>
+    <button class="btn-calcular" onclick="calcEspecial()">▶ Calcular</button>
+    <div id="res_esp" class="resultado"></div>
+    <div id="expgrp_esp" class="export-group">
+      <button class="btn-exportar" onclick="exportar('esp')">🖨 Imprimir</button>
+      <button class="btn-exp-word" onclick="exportarWord('esp')">📄 Exportar Word</button>
+      <button class="btn-exp-pdf" onclick="exportarPDF('esp')">📑 Exportar PDF</button>
+    </div>
+
+    <div class="section-sep"></div>
+    <div class="sub-title">Adiciones / Reformas</div>
+    <div class="form-grid">
+      <div class="field"><label>Tipo</label><select id="tipo_adic"><option value="adicion">Adición/Ampliación</option><option value="reforma">Reforma (50%)</option></select></div>
+      <div class="field"><label>% tarifa base</label><input type="number" id="pct_adic" placeholder="ej. 2" step="0.01" min="0"></div>
+      <div class="field"><label>Área (m²)</label><input type="number" id="area_adic" placeholder="ej. 30" min="0"></div>
+      <div class="field"><label>Base salarial</label><select id="base_adic"><option value="smmlv">SMMLV</option><option value="smdlv">SMDLV</option></select></div>
+    </div>
+    <div class="checkbox-field"><input type="checkbox" id="rad_adic"><label for="rad_adic">¿Ya realizó pago por radicación?</label></div>
+    <button class="btn-calcular" onclick="calcAdicion()">▶ Calcular</button>
+    <div id="res_adic" class="resultado"></div>
+    <div id="expgrp_adic" class="export-group">
+      <button class="btn-exportar" onclick="exportar('adic')">🖨 Imprimir</button>
+      <button class="btn-exp-word" onclick="exportarWord('adic')">📄 Exportar Word</button>
+      <button class="btn-exp-pdf" onclick="exportarPDF('adic')">📑 Exportar PDF</button>
+    </div>
+  </div>
+
+  <!-- ═══ SUBDIVISIÓN ═══ -->
+  <div id="tab-subdivision" class="card">
+    <div class="card-title"><span class="dot"></span>Licencia de Subdivisión (Art. 100-2)</div>
+    <div class="form-grid">
+      <div class="field"><label>Área del lote (ha)</label><input type="number" id="hectareas" placeholder="ej. 2.5" step="0.01" min="0"></div>
+      <div class="field"><label>Tipo propietario</label><select id="tipo_sub"><option value="normal">General (×1.5)</option><option value="campesino">Campesino / Área protegida (×0.5)</option></select></div>
+    </div>
+    <div class="checkbox-field"><input type="checkbox" id="rad_sub"><label for="rad_sub">¿Ya realizó pago por radicación?</label></div>
+    <button class="btn-calcular" onclick="calcSubdivision()">▶ Calcular</button>
+    <div id="res_sub" class="resultado"></div>
+    <div id="expgrp_sub" class="export-group">
+      <button class="btn-exportar" onclick="exportar('sub')">🖨 Imprimir</button>
+      <button class="btn-exp-word" onclick="exportarWord('sub')">📄 Exportar Word</button>
+      <button class="btn-exp-pdf" onclick="exportarPDF('sub')">📑 Exportar PDF</button>
+    </div>
+  </div>
+
+  <!-- ═══ URBANISMO ═══ -->
+  <div id="tab-urbanismo" class="card">
+    <div class="card-title"><span class="dot"></span>Licencia de Urbanismo (Art. 99 — Párr. 1°)</div>
+    <div class="sub-title">A. Urbanización</div>
+    <div class="form-grid"><div class="field"><label>Área neta (m²)</label><input type="number" id="area_urb2" placeholder="ej. 5000" min="0"></div></div>
+    <div class="checkbox-field"><input type="checkbox" id="rad_urb2"><label for="rad_urb2">¿Ya realizó pago por radicación?</label></div>
+    <button class="btn-calcular" onclick="calcUrbanizacion()">▶ Calcular</button>
+    <div id="res_urb2" class="resultado"></div>
+    <div id="expgrp_urb2" class="export-group">
+      <button class="btn-exportar" onclick="exportar('urb2')">🖨 Imprimir</button>
+      <button class="btn-exp-word" onclick="exportarWord('urb2')">📄 Exportar Word</button>
+      <button class="btn-exp-pdf" onclick="exportarPDF('urb2')">📑 Exportar PDF</button>
+    </div>
+
+    <div class="section-sep"></div>
+    <div class="sub-title">B. Parcelación</div>
+    <div class="form-grid"><div class="field"><label>Área bruta (m²)</label><input type="number" id="area_parc" placeholder="ej. 10000" min="0"></div></div>
+    <div class="checkbox-field"><input type="checkbox" id="rad_parc"><label for="rad_parc">¿Ya realizó pago por radicación?</label></div>
+    <button class="btn-calcular" onclick="calcParcelacion()">▶ Calcular</button>
+    <div id="res_parc" class="resultado"></div>
+    <div id="expgrp_parc" class="export-group">
+      <button class="btn-exportar" onclick="exportar('parc')">🖨 Imprimir</button>
+      <button class="btn-exp-word" onclick="exportarWord('parc')">📄 Exportar Word</button>
+      <button class="btn-exp-pdf" onclick="exportarPDF('parc')">📑 Exportar PDF</button>
+    </div>
+
+    <div class="section-sep"></div>
+    <div class="sub-title">C. Condominio Rural Campestre</div>
+    <div class="form-grid"><div class="field"><label>Área neta (m²)</label><input type="number" id="area_condR" placeholder="ej. 3000" min="0"></div></div>
+    <div class="checkbox-field"><input type="checkbox" id="rad_condR"><label for="rad_condR">¿Ya realizó pago por radicación?</label></div>
+    <button class="btn-calcular" onclick="calcCondominioRural()">▶ Calcular</button>
+    <div id="res_condR" class="resultado"></div>
+    <div id="expgrp_condR" class="export-group">
+      <button class="btn-exportar" onclick="exportar('condR')">🖨 Imprimir</button>
+      <button class="btn-exp-word" onclick="exportarWord('condR')">📄 Exportar Word</button>
+      <button class="btn-exp-pdf" onclick="exportarPDF('condR')">📑 Exportar PDF</button>
+    </div>
+  </div>
+
+  <!-- ═══ HILOS ═══ -->
+  <div id="tab-hilos" class="card">
+    <div class="card-title"><span class="dot"></span>Hilos / Alineamiento / Nomenclatura (Art. 99-3)</div>
+    <div class="form-grid">
+      <div class="field"><label>Uso del predio</label>
+        <select id="uso_hilo">
+          <option value="0">Vivienda campesina (exento)</option>
+          <option value="3">Predio ≤200m² (vivienda)</option>
+          <option value="4">Predio ≥201m² (vivienda)</option>
+          <option value="5">Otros usos (comercio, industria…)</option>
+        </select>
+      </div>
+    </div>
+    <div class="checkbox-field"><input type="checkbox" id="nomen" onchange="document.getElementById('nomen_field').style.display=this.checked?'grid':'none'"><label for="nomen">¿Incluir nomenclatura? (zona urbana · 1.5 SMDLV/acceso)</label></div>
+    <div class="form-grid" id="nomen_field" style="display:none"><div class="field"><label>N° accesos</label><input type="number" id="accesos" value="1" min="1"></div></div>
+    <div class="checkbox-field"><input type="checkbox" id="rad_hilos"><label for="rad_hilos">¿Ya realizó pago por radicación?</label></div>
+    <button class="btn-calcular" onclick="calcHilos()">▶ Calcular</button>
+    <div id="res_hilos" class="resultado"></div>
+    <div id="expgrp_hilos" class="export-group">
+      <button class="btn-exportar" onclick="exportar('hilos')">🖨 Imprimir</button>
+      <button class="btn-exp-word" onclick="exportarWord('hilos')">📄 Exportar Word</button>
+      <button class="btn-exp-pdf" onclick="exportarPDF('hilos')">📑 Exportar PDF</button>
+    </div>
+  </div>
+
+  <!-- ═══ TIERRA ═══ -->
+  <div id="tab-tierra" class="card">
+    <div class="card-title"><span class="dot"></span>Movimientos de Tierra (Art. 99-4)</div>
+    <div class="form-grid">
+      <div class="field"><label>Volumen (m³)</label><input type="number" id="vol_tierra" placeholder="ej. 250" min="0"></div>
+      <div class="field"><label>Tipo</label><select id="tipo_tierra"><option value="normal">General (×0.20)</option><option value="campesino">Campesino (×0.05)</option><option value="infraccion">Infracción (×1.0)</option></select></div>
+    </div>
+    <div class="checkbox-field"><input type="checkbox" id="rad_tierra"><label for="rad_tierra">¿Ya realizó pago por radicación?</label></div>
+    <button class="btn-calcular" onclick="calcTierra()">▶ Calcular</button>
+    <div id="res_tierra" class="resultado"></div>
+    <div id="expgrp_tierra" class="export-group">
+      <button class="btn-exportar" onclick="exportar('tierra')">🖨 Imprimir</button>
+      <button class="btn-exp-word" onclick="exportarWord('tierra')">📄 Exportar Word</button>
+      <button class="btn-exp-pdf" onclick="exportarPDF('tierra')">📑 Exportar PDF</button>
+    </div>
+  </div>
+
+  <!-- ═══ P.H. ═══ -->
+  <div id="tab-ph" class="card">
+    <div class="card-title"><span class="dot"></span>Visto Bueno Propiedad Horizontal (Art. 99-5)</div>
+    <div class="form-grid"><div class="field"><label>Área total (m²)</label><input type="number" id="area_ph" placeholder="ej. 800" min="0"></div></div>
+    <div class="checkbox-field"><input type="checkbox" id="rad_ph"><label for="rad_ph">¿Ya realizó pago por radicación?</label></div>
+    <button class="btn-calcular" onclick="calcPH()">▶ Calcular</button>
+    <div id="res_ph" class="resultado"></div>
+    <div id="expgrp_ph" class="export-group">
+      <button class="btn-exportar" onclick="exportar('ph')">🖨 Imprimir</button>
+      <button class="btn-exp-word" onclick="exportarWord('ph')">📄 Exportar Word</button>
+      <button class="btn-exp-pdf" onclick="exportarPDF('ph')">📑 Exportar PDF</button>
+    </div>
+  </div>
+
+  <!-- ═══ VÍAS ═══ -->
+  <div id="tab-vias" class="card">
+    <div class="card-title"><span class="dot"></span>Ocupación Transitoria de Vías (Art. 99-6)</div>
+    <div class="form-grid"><div class="field"><label>Número de días</label><input type="number" id="dias_via" placeholder="ej. 10" min="1"></div></div>
+    <div class="checkbox-field"><input type="checkbox" id="rad_vias"><label for="rad_vias">¿Ya realizó pago por radicación?</label></div>
+    <button class="btn-calcular" onclick="calcVias()">▶ Calcular</button>
+    <div id="res_vias" class="resultado"></div>
+    <div id="expgrp_vias" class="export-group">
+      <button class="btn-exportar" onclick="exportar('vias')">🖨 Imprimir</button>
+      <button class="btn-exp-word" onclick="exportarWord('vias')">📄 Exportar Word</button>
+      <button class="btn-exp-pdf" onclick="exportarPDF('vias')">📑 Exportar PDF</button>
+    </div>
+  </div>
+</main>
+
+<footer>
+  Liquidador basado en Acuerdo N° 08 del 30 de agosto de 2016 · Municipio de El Santuario, Antioquia<br>
+  Herramienta de apoyo — valores oficiales deben ser confirmados en la Secretaría de Planeación y Vivienda · F-CU 033 V.0.0 Diciembre/2021
+</footer>
+
+<!-- ═══ PLANTILLA IMPRESIÓN ═══ -->
+<div id="print-template"></div>
+
+<script>
+/* ── HELPERS ── */
+const smmlv=()=>parseFloat(document.getElementById('smmlv').value)||0;
+const smdlv=()=>parseFloat(document.getElementById('smdlv').value)||0;
+const pagoRad=()=>parseFloat(document.getElementById('pago_rad_monto').value)||0;
+const fmt=v=>'$'+Math.round(v).toLocaleString('es-CO');
+const store={};
+
+function numeroALetras(n){
+  n=Math.round(n);
+  const u=['','UN','DOS','TRES','CUATRO','CINCO','SEIS','SIETE','OCHO','NUEVE','DIEZ','ONCE','DOCE','TRECE','CATORCE','QUINCE','DIECISÉIS','DIECISIETE','DIECIOCHO','DIECINUEVE'];
+  const d=['','','VEINTE','TREINTA','CUARENTA','CINCUENTA','SESENTA','SETENTA','OCHENTA','NOVENTA'];
+  const c=['','CIENTO','DOSCIENTOS','TRESCIENTOS','CUATROCIENTOS','QUINIENTOS','SEISCIENTOS','SETECIENTOS','OCHOCIENTOS','NOVECIENTOS'];
+  if(n===0) return 'CERO';
+  if(n<20) return u[n];
+  if(n<100){
+    const t=Math.floor(n/10), r=n%10;
+    return r===0?d[t]:t===2?'VEINTIÚN':d[t]+' Y '+u[r];
+  }
+  if(n<1000){
+    const t=Math.floor(n/100), r=n%100;
+    return r===0?c[t]:c[t]+' '+numeroALetras(r);
+  }
+  if(n<2000) return 'MIL '+numeroALetras(n%1000);
+  if(n<1000000){
+    const t=Math.floor(n/1000), r=n%1000;
+    return numeroALetras(t)+' MIL'+(r>0?' '+numeroALetras(r):'');
+  }
+  if(n<2000000) return 'UN MILLÓN'+(n%1000000>0?' '+numeroALetras(n%1000000):'');
+  return numeroALetras(Math.floor(n/1000000))+' MILLONES'+(n%1000000>0?' '+numeroALetras(n%1000000):'');
+}
+function valorLetras(n){return numeroALetras(Math.round(n))+' PESOS M/CTE.';}
+
+function showTab(name,btn){
+  document.querySelectorAll('.card').forEach(c=>c.classList.remove('active'));
+  document.querySelectorAll('.tab-btn').forEach(b=>b.classList.remove('active'));
+  document.getElementById('tab-'+name).classList.add('active');
+  btn.classList.add('active');
+}
+function getTitular(){
+  return{
+    nombre:document.getElementById('t_nombre').value||'—',
+    cedula:document.getElementById('t_cedula').value||'—',
+    direccion:document.getElementById('t_direccion').value||'—',
+    barrio:document.getElementById('t_barrio').value||'—',
+    radicado:document.getElementById('t_radicado').value||'—',
+    fecha:document.getElementById('t_fecha').value||new Date().toISOString().slice(0,10),
+    tipoLic:document.getElementById('t_tipo_lic').value,
+    modalidad:document.getElementById('t_modalidad').value||'—',
+    secretario:document.getElementById('t_secretario').value||'Secretario(a) de Planeación y Vivienda',
+  };
+}
+function fechaLarga(iso){
+  if(!iso) return '';
+  const[y,m,d]=iso.split('-');
+  const meses=['ENERO','FEBRERO','MARZO','ABRIL','MAYO','JUNIO','JULIO','AGOSTO','SEPTIEMBRE','OCTUBRE','NOVIEMBRE','DICIEMBRE'];
+  return `${parseInt(d)} DE ${meses[parseInt(m)-1]} DE ${y}`;
+}
+
+function showResultado(id,items,subtotal,stamp,descRad,radChecked,nota=''){
+  const total=subtotal+stamp-descRad;
+  const el=document.getElementById(id);
+  const rows=items.map(i=>`<li><span class="label">${i[0]}</span><span class="val">${i[1]}</span></li>`).join('');
+  el.innerHTML=`
+    <div class="resultado-header">— Resultado de Liquidación —</div>
+    <div class="resultado-box"><ul class="resultado-items">
+      ${rows}
+      <li class="sep-row"><span class="label">Subtotal impuesto</span><span class="val">${fmt(subtotal)}</span></li>
+      <li class="stamp-row"><span class="label">Estampilla Pro-Cultura (2%)</span><span class="val">${fmt(stamp)}</span></li>
+      <li class="sep-row"><span class="label">Estampilla ProCultura + Subtotal</span><span class="val">${fmt(subtotal+stamp)}</span></li>
+      ${radChecked?`<li class="descuento-row"><span class="label">(-) Pago por radicación descontado</span><span class="val">- ${fmt(descRad)}</span></li>`:'<li><span class="label">Pago por radicación referencia</span><span class="val">$0</span></li>'}
+      <li class="total-row"><span class="label">VALOR POR PAGAR</span><span class="val">${fmt(total)}</span></li>
+    </ul>${nota?`<div class="nota">${nota}</div>`:''}</div>`;
+  el.classList.add('visible');
+  store[id]={items,subtotal,stamp,descRad,radChecked,total,nota};
+  const k=id.replace('res_','');
+  const grp=document.getElementById('expgrp_'+k);
+  if(grp) grp.classList.add('visible');
+}
+function err(id,msg){
+  const el=document.getElementById(id);
+  el.innerHTML=`<div style="background:rgba(139,58,42,.1);color:#8b3a2a;padding:.8rem 1rem;font-size:.82rem;border-radius:4px;border:1px solid #8b3a2a;">⚠ ${msg}</div>`;
+  el.classList.add('visible');
+}
+
+/* ── CÁLCULOS ── */
+function calcUrbanResidencial(){
+  const e=document.getElementById('estrato').value;
+  let area=parseFloat(document.getElementById('area_urb').value)||0;
+  const r=document.getElementById('rad_urb').checked;
+  if(!e) return err('res_urb','Seleccione un estrato.');
+  if(area<=0) return err('res_urb','Ingrese un área válida.');
+  const orig=area; if(area<60&&['1','2','3','456'].includes(e)) area=60;
+  const C={'1':{f:.62,p:.01,l:'Residencial Estrato 1 · SMMLV×0,62×m²×1%'},'2':{f:.93,p:.02,l:'Residencial Estrato 2 · SMMLV×0,93×m²×2%'},'3':{f:1.24,p:.02,l:'Residencial Estrato 3 · SMMLV×1,24×m²×2%'},'456':{f:1.24,p:.025,l:'Residencial Estrato 4-6 · SMMLV×1,24×m²×2,5%'},'inst':{f:1.24,p:.025,l:'Institucional · SMMLV×1,24×m²×2,5%'},'rec':{f:1.55,p:.025,l:'Recreacional · SMMLV×1,55×m²×2,5%'},'edu':{f:.60,p:.025,l:'Educativo/Religioso · SMMLV×0,60×m²×2,5%'}};
+  const c=C[e]; const b=smmlv(); const sub=b*c.f*area*c.p;
+  showResultado('res_urb',[['Tipo',c.l],['SMMLV vigente',fmt(b)],['Área (m²)',area+' m²'+(orig<60&&['1','2','3','456'].includes(e)?' (mín. 60m²)':'')],['Fórmula',`${fmt(b)} × ${c.f} × ${area} × ${(c.p*100).toFixed(1)}%`],['Impuesto de construcción',fmt(sub)]],sub,sub*.02,r?pagoRad():0,r,`Art. 19 Acuerdo N°08/2016 · Anticipo ½ SMMLV=${fmt(b*.5)} descontable`);
+}
+function calcRuralCampesino(){
+  const area=parseFloat(document.getElementById('area_camp').value)||0;
+  const r=document.getElementById('rad_camp').checked;
+  if(area<=0) return err('res_camp','Ingrese un área válida.');
+  const s=smdlv(); let p,l;
+  if(area<=70){p=.05;l='≤70m² · SMDLV×5%×m²';} else if(area<=90){p=.10;l='71-90m² · SMDLV×10%×m²';} else if(area<=120){p=.15;l='91-120m² · SMDLV×15%×m²';} else if(area<=150){p=.20;l='121-150m² · SMDLV×20%×m²';} else if(area<=200){p=.30;l='151-200m² · SMDLV×30%×m²';} else{p=.50;l='≥201m² · SMDLV×50%×m²';}
+  const sub=s*p*area;
+  showResultado('res_camp',[['Rango',l],['SMDLV vigente',fmt(s)],['Área',area+' m²'],['Fórmula',`${fmt(s)} × ${(p*100)}% × ${area}`]],sub,sub*.02,r?pagoRad():0,r,'* Requiere certificación de habitante campesino.');
+}
+function calcRuralCampestre(){
+  const area=parseFloat(document.getElementById('area_campe').value)||0;
+  const ec=document.getElementById('condom').value==='si';
+  const r=document.getElementById('rad_campe').checked;
+  if(area<=0) return err('res_campe','Ingrese un área válida.');
+  const s=smdlv(); let p,l;
+  if(area<=100){p=.75;l='≤100m² · SMDLV×75%×m²';} else if(area<=150){p=1;l='101-150m² · SMDLV×100%×m²';} else if(area<=250){p=1.25;l='151-250m² · SMDLV×125%×m²';} else{p=1.5;l='≥251m² · SMDLV×150%×m²';}
+  const f=ec?.75:1; const sub=s*p*area*f;
+  showResultado('res_campe',[['Rango',l],['SMDLV vigente',fmt(s)],['Área',area+' m²'],['Factor condominio',ec?'× 0,75':'N/A'],['Fórmula',`${fmt(s)} × ${(p*100)}% × ${area}${ec?' × 0,75':''}`]],sub,sub*.02,r?pagoRad():0,r);
+}
+function calcEspecial(){
+  const tipo=document.getElementById('tipo_esp').value;
+  const area=parseFloat(document.getElementById('area_esp').value)||0;
+  const r=document.getElementById('rad_esp').checked;
+  if(area<=0) return err('res_esp','Ingrese un área válida.');
+  const s=smdlv();
+  const C={'establo_100':{p:.07,l:'Establos/Galpones ≤100m² · SMDLV×7%×m²'},'establo_101':{p:.15,l:'Establos/Galpones >100m² · SMDLV×15%×m²'},'cab_25':{p:.15,l:'Caballerizas ≤25m² · SMDLV×15%×m²'},'cab_mas':{p:.40,l:'Caballerizas >25m² · SMDLV×40%×m²'},'comercial':{p:1,l:'Comercial/Servicios/Bodegas · SMDLV×100%×m²'},'industrial':{p:2,l:'Industrial · SMDLV×200%×m²'}};
+  const c=C[tipo]; const sub=s*c.p*area;
+  showResultado('res_esp',[['Tipo',c.l],['SMDLV vigente',fmt(s)],['Área',area+' m²'],['Fórmula',`${fmt(s)} × ${(c.p*100)}% × ${area}`]],sub,sub*.02,r?pagoRad():0,r);
+}
+function calcAdicion(){
+  const to=document.getElementById('tipo_adic').value;
+  const pct=parseFloat(document.getElementById('pct_adic').value)||0;
+  const area=parseFloat(document.getElementById('area_adic').value)||0;
+  const bt=document.getElementById('base_adic').value;
+  const r=document.getElementById('rad_adic').checked;
+  if(pct<=0||area<=0) return err('res_adic','Complete todos los campos.');
+  const bv=bt==='smmlv'?smmlv():smdlv();
+  const f=to==='reforma'?.5:1; const sub=bv*(pct/100)*area*f;
+  showResultado('res_adic',[['Operación',to==='reforma'?'Reforma (50%)':'Adición/Ampliación'],['Base',`${bt.toUpperCase()} = ${fmt(bv)}`],['% tarifa',pct+'%'],['Área',area+' m²'],['Factor',to==='reforma'?'× 0,5':'× 1'],['Fórmula',`${fmt(bv)} × ${pct}% × ${area}${to==='reforma'?' × 0,5':''}`]],sub,sub*.02,r?pagoRad():0,r);
+}
+function calcSubdivision(){
+  const ha=parseFloat(document.getElementById('hectareas').value)||0;
+  const t=document.getElementById('tipo_sub').value;
+  const r=document.getElementById('rad_sub').checked;
+  if(ha<=0) return err('res_sub','Ingrese el área en hectáreas.');
+  const f=t==='campesino'?.5:1.5; const sub=smmlv()*f*ha;
+  showResultado('res_sub',[['SMMLV vigente',fmt(smmlv())],['Área',ha+' ha'],['Factor',t==='campesino'?'0,5 (campesino/área protegida)':'1,5 (general)'],['Fórmula',`${fmt(smmlv())} × ${f} × ${ha} ha`]],sub,sub*.02,r?pagoRad():0,r,t==='campesino'?'* Requiere certificación Sec. Desarrollo Agropecuario o Acuerdo CORNARE.':'');
+}
+function calcUrbanizacion(){
+  const area=parseFloat(document.getElementById('area_urb2').value)||0;
+  const r=document.getElementById('rad_urb2').checked;
+  if(area<=0) return err('res_urb2','Ingrese el área en m².');
+  const sub=area*.10*smdlv();
+  showResultado('res_urb2',[['SMDLV vigente',fmt(smdlv())],['Área neta',area+' m²'],['Fórmula',`${area} × 10% × ${fmt(smdlv())}`]],sub,sub*.02,r?pagoRad():0,r);
+}
+function calcParcelacion(){
+  const area=parseFloat(document.getElementById('area_parc').value)||0;
+  const r=document.getElementById('rad_parc').checked;
+  if(area<=0) return err('res_parc','Ingrese el área en m².');
+  const sub=area*.015*smdlv();
+  showResultado('res_parc',[['SMDLV vigente',fmt(smdlv())],['Área bruta',area+' m²'],['Fórmula',`${area} × 1,5% × ${fmt(smdlv())}`]],sub,sub*.02,r?pagoRad():0,r);
+}
+function calcCondominioRural(){
+  const area=parseFloat(document.getElementById('area_condR').value)||0;
+  const r=document.getElementById('rad_condR').checked;
+  if(area<=0) return err('res_condR','Ingrese el área en m².');
+  const sub=area*.03*smdlv();
+  showResultado('res_condR',[['SMDLV vigente',fmt(smdlv())],['Área neta',area+' m²'],['Fórmula',`${area} × 3% × ${fmt(smdlv())}`]],sub,sub*.02,r?pagoRad():0,r);
+}
+function calcHilos(){
+  const uso=parseInt(document.getElementById('uso_hilo').value);
+  const inclN=document.getElementById('nomen').checked;
+  const acc=parseInt(document.getElementById('accesos')?.value)||1;
+  const r=document.getElementById('rad_hilos').checked;
+  const s=smdlv(); const h=uso*s; const n=inclN?1.5*s*acc:0; const sub=h+n;
+  const items=[['SMDLV vigente',fmt(s)],['Tarifa hilos',uso===0?'EXENTO (vivienda campesina)':`${uso} SMDLV = ${fmt(h)}`]];
+  if(inclN) items.push(['Nomenclatura',`1,5 SMDLV × ${acc} acceso(s) = ${fmt(n)}`]);
+  showResultado('res_hilos',items,sub,sub*.02,r?pagoRad():0,r,'* Vigencia del alineamiento: 1 año.');
+}
+function calcTierra(){
+  const vol=parseFloat(document.getElementById('vol_tierra').value)||0;
+  const tipo=document.getElementById('tipo_tierra').value;
+  const r=document.getElementById('rad_tierra').checked;
+  if(vol<=0) return err('res_tierra','Ingrese el volumen en m³.');
+  const u=Math.ceil(vol/50); const fs={normal:.20,campesino:.05,infraccion:1.0}; const f=fs[tipo]; const sub=smmlv()*f*u;
+  showResultado('res_tierra',[['SMMLV vigente',fmt(smmlv())],['Volumen',vol+' m³'],['Unidades 50m³',u],['Factor',f],['Fórmula',`${fmt(smmlv())} × ${f} × ${u}`]],sub,sub*.02,r?pagoRad():0,r,tipo==='infraccion'?'* Infracción: 1 SMMLV/50m³.':'');
+}
+function calcPH(){
+  const area=parseFloat(document.getElementById('area_ph').value)||0;
+  const r=document.getElementById('rad_ph').checked;
+  if(area<=0) return err('res_ph','Ingrese el área total en m².');
+  const s=smmlv(); let f,l;
+  if(area<=500){f=.25;l='≤500m² · 0,25 SMMLV';} else if(area<=750){f=.5;l='501-750m² · 0,50 SMMLV';} else if(area<=1000){f=.75;l='751-1000m² · 0,75 SMMLV';} else if(area<=1250){f=1;l='1001-1250m² · 1 SMMLV';} else if(area<=1500){f=2;l='1251-1500m² · 2 SMMLV';} else if(area<=1750){f=3;l='1501-1750m² · 3 SMMLV';} else{f=4;l='≥1751m² · 4 SMMLV';}
+  const sub=s*f;
+  showResultado('res_ph',[['SMMLV vigente',fmt(s)],['Área total',area+' m²'],['Rango',l],['Fórmula',`${fmt(s)} × ${f}`]],sub,sub*.02,r?pagoRad():0,r);
+}
+function calcVias(){
+  const dias=parseInt(document.getElementById('dias_via').value)||0;
+  const r=document.getElementById('rad_vias').checked;
+  if(dias<=0) return err('res_vias','Ingrese el número de días.');
+  const sub=4*smdlv()*dias;
+  showResultado('res_vias',[['SMDLV vigente',fmt(smdlv())],['Días',dias],['Tarifa diaria',`4 SMDLV = ${fmt(4*smdlv())}`],['Fórmula',`4 × ${fmt(smdlv())} × ${dias}`]],sub,sub*.02,r?pagoRad():0,r,'* Requiere autorización previa Alcaldía.');
+}
+
+/* ── EXPORTAR / IMPRIMIR ── */
+function exportar(key){
+  const d=store['res_'+key]; if(!d) return;
+  const t=getTitular();
+  const fL=fechaLarga(t.fecha);
+
+  /* Filas de detalle */
+  const itemRows=d.items.map(i=>`
+    <tr><td colspan="5" class="liq-item-desc">${i[0]}: ${i[1]}</td></tr>`).join('');
+
+  /* Calcular descripción fórmula para la fila de cálculo */
+  const formulaRow=d.items.find(i=>i[0]==='Fórmula');
+  const calcDisplay=formulaRow?`<tr class="liq-item-calc"><td colspan="7">${formulaRow[1]}</td><td style="text-align:right;font-weight:bold;">${fmt(d.subtotal)}</td></tr>`:'';
+
+  const html=`
+  <!-- ══ PÁGINA 1: LIQUIDACIÓN ══ -->
+  <div class="pag1">
+
+    <!-- Membrete oficial -->
+    <table class="membrete">
+      <tr>
+        <td class="logo-cell" rowspan="4">
+          <img src="data:image/png;base64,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" style="width:70px;height:auto;" alt="Escudo El Santuario">
+          <div class="logo-text">Municipio De<br>El Santuario</div>
+        </td>
+        <td class="titulo-cell" rowspan="4">
+          FORMATO ÚNICO<br>
+          LIQUIDACIÓN DE IMPUESTO POR ACTUACIONES URBANÍSTICAS<br>
+          SECRETARIA DE PLANEACIÓN Y VIVIENDA<br>
+          UNIDAD DE CONTROL URBANISITICO
+        </td>
+        <td class="codigo-cell">Código: F-CU 033</td>
+      </tr>
+      <tr><td class="codigo-cell">Versión: 0.0</td></tr>
+      <tr><td class="codigo-cell">Fecha: ${t.fecha}</td></tr>
+      <tr><td class="codigo-cell">Página: 1 de 2</td></tr>
+    </table>
+
+    <!-- Datos generales -->
+    <div class="dato-box" style="margin-top:10px;">
+      Municipio El Santuario – Antioquia, Fecha: <b>${fL}</b>
+    </div>
+    <div class="dato-box">
+      <b>Nombre del propietario y/o interesado:</b> ${t.nombre}<br>
+      Número de cédula de ciudadanía &nbsp;&nbsp;&nbsp;: ${t.cedula}<br>
+      <b>Dirección del predio:</b> ${t.direccion} &nbsp;|&nbsp; <b>Barrio/Vereda:</b> ${t.barrio}<br>
+      <b>Radicado N°:</b> ${t.radicado} &nbsp;|&nbsp; <b>Modalidad:</b> ${t.modalidad}
+    </div>
+
+    <!-- Items de liquidación -->
+    <div class="liq-section-title">${t.tipoLic.toUpperCase()}:</div>
+    ${d.items.filter(i=>i[0]!=='Fórmula').map((i,idx)=>`
+      <div class="liq-item-desc">${idx+1}. &nbsp;${i[0].toUpperCase()}: &nbsp;${i[1]}</div>
+    `).join('')}
+    ${formulaRow?`<table class="liq-item-calc"><tr>
+      ${formulaRow[1].split('×').map(p=>`<td>${p.trim()}</td>`).join('<td style="font-weight:bold;">*</td>')}
+      <td class="val-col" style="text-align:right;font-weight:bold;">${fmt(d.subtotal)}</td>
+    </tr></table>`:''}
+
+    <!-- Estampilla ProCultura -->
+    <div class="stamp-section">
+      <b>ESTAMPILLA 2% de ESTAMPILLA PROCULTURA</b>
+      <table class="stamp-calc"><tr>
+        <td style="text-align:left;font-weight:bold;">${fmt(d.subtotal)}</td>
+        <td>*</td><td>2%</td><td style="font-weight:bold;text-align:right;">${fmt(d.stamp)}</td>
+      </tr></table>
+    </div>
+
+    <!-- Resumen final -->
+    <table class="resumen">
+      <tr><td class="desc-col bg-blue">SUBTOTAL CONSTRUCCION 1</td><td class="val-col bg-blue">${fmt(d.subtotal)}</td></tr>
+      <tr><td class="desc-col bg-blue">ESTAMPILLA PROCULTURA + SUBTOTAL</td><td class="val-col bg-blue">${fmt(d.subtotal+d.stamp)}</td></tr>
+      <tr><td class="desc-col">PAGO PAR RADICACION REFERENCIA</td><td class="val-col">${d.radChecked?'- '+fmt(d.descRad):'$0'}</td></tr>
+      <tr><td class="desc-col bg-total"> VALOR POR PAGAR</td><td class="val-col bg-total">${fmt(d.total)}</td></tr>
+    </table>
+
+    ${d.nota?`<p style="font-size:7.5pt;color:#555;margin-top:6px;font-style:italic;">${d.nota}</p>`:''}
+
+    <!-- Firma página 1 -->
+    <div class="firma-p1" style="margin-top:22px;">
+      ${t.secretario}<br>
+      <span style="font-size:8.5pt;font-weight:normal;">Secretario de Planeación y vivienda</span>
+    </div>
+
+    <div class="footer-code">F-CU 033 V. 0.0 Diciembre /2021</div>
+  </div>
+
+  <!-- ══ PÁGINA 2: CUENTA DE COBRO ══ -->
+  <div class="pag2">
+    <div class="p2-outer">
+      <div class="p2-logo">
+        <img src="data:image/png;base64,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" style="width:65px;height:auto;" alt="Escudo El Santuario">
+        <div class="p2-logo-text">Municipio De<br>El Santuario</div>
+      </div>
+
+      <div class="p2-admon">
+        ADMINISTRACIÓN MUNICIPAL<br>
+        SECRETARIA DE PLANEACIÓN Y VIVIENDA
+      </div>
+
+      <div class="p2-tipo-lic">${t.tipoLic.toUpperCase()} ${t.modalidad.toUpperCase()}</div>
+
+      <div class="p2-cuenta">CUENTA DE COBRO NÚMERO ${t.radicado}</div>
+
+      <div class="p2-body">
+        <div class="center">EL SEÑOR</div>
+        <div class="center">${t.nombre.toUpperCase()}</div>
+        <div class="center">Identificado con cédula de ciudadanía No. ${t.cedula}</div>
+      </div>
+
+      <div class="p2-debe">DEBE A:</div>
+
+      <div class="p2-muni">EL MUNICIPIO DE EL SANTUARIO – ANTIOQUIA</div>
+      <div class="p2-muni">IDENTIFICADO CON NIT: &nbsp;890 983 813-8</div>
+
+      <div class="p2-valor-num">EL VALOR DE: ${fmt(d.total)}</div>
+      <div class="p2-valor-letras">${valorLetras(d.total)}</div>
+
+      <div style="font-size:9.5pt;margin-bottom:4px;">Por conceptos de:</div>
+      <table class="p2-conceptos">
+        <tr><td>Impuesto de DELINEACION</td><td>${fmt(d.subtotal)}</td></tr>
+        <tr><td>ESTAMPILLA PROCULTURA</td><td>${fmt(d.stamp)}</td></tr>
+        ${d.radChecked?`<tr><td>DESCUENTO PAGO RADICACIÓN</td><td>- ${fmt(d.descRad)}</td></tr>`:''}
+      </table>
+
+      <div class="p2-firma">${t.secretario}</div>
+      <div class="p2-firma">SECRETARIO DE PLANEACIÓN Y VIVIENDA</div>
+      <div class="p2-valid">${fL} – VALIDO POR DOS MESES</div>
+    </div>
+
+    <div class="footer-code">F-CU 033 V. 0.0 Diciembre /2021</div>
+  </div>`;
+
+  document.getElementById('print-template').innerHTML=html;
+  window.print();
+}
+
+/* ── ESCUDO BASE64 ── */
+const ESCUDO_B64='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';
+
+/* ── HELPER: genera el HTML completo para exportar ── */
+function buildExportHTML(key, inline=false){
+  const data=store['res_'+key]; if(!data) return null;
+  const t=getTitular();
+  const fL=fechaLarga(t.fecha);
+  const formulaRow=data.items.find(i=>i[0]==='Fórmula');
+  const itemsHTML=data.items.filter(i=>i[0]!=='Fórmula').map((item,idx)=>
+    `<div class="liq-item-desc">${idx+1}. &nbsp;${item[0].toUpperCase()}: &nbsp;${item[1]}</div>`
+  ).join('');
+  const formulaHTML=formulaRow?`<table class="liq-item-calc"><tr>
+    ${formulaRow[1].split('×').map(p=>`<td>${p.trim()}</td>`).join('<td style="font-weight:bold">×</td>')}
+    <td style="text-align:right;font-weight:bold">${fmt(data.subtotal)}</td>
+  </tr></table>`:'';
+
+  return `<!DOCTYPE html><html lang="es"><head><meta charset="UTF-8">
+  <style>
+    body{font-family:Arial,sans-serif;font-size:9.5pt;color:#000;margin:0;padding:0;}
+    .pag1,.pag2{padding:12mm 14mm;}
+    .pag2{page-break-before:always;}
+    table{border-collapse:collapse;}
+    .membrete{width:100%;margin-bottom:8px;}
+    .membrete td{border:1.5px solid #000;vertical-align:middle;padding:4px 7px;}
+    .logo-cell{width:90px;text-align:center;}
+    .logo-text{font-size:7pt;font-weight:bold;line-height:1.4;margin-top:3px;}
+    .titulo-cell{text-align:center;font-weight:bold;font-size:9.5pt;line-height:1.8;padding:6px 10px;}
+    .codigo-cell{width:130px;font-size:8pt;line-height:2;padding:3px 8px;}
+    .dato-box{border:1px solid #000;padding:4px 8px;margin-bottom:5px;font-size:9pt;}
+    .liq-section-title{font-weight:bold;font-size:9pt;margin:7px 0 3px;text-decoration:underline;}
+    .liq-item-desc{border:1px solid #ccc;padding:4px 7px;font-size:8.5pt;background:#f5f5f5;margin-bottom:1px;}
+    .liq-item-calc{width:100%;border-collapse:collapse;margin-bottom:6px;}
+    .liq-item-calc td{border:1px solid #000;padding:3px 6px;font-size:9pt;text-align:center;}
+    .stamp-section{border:1px solid #000;padding:4px 7px;margin:6px 0;font-size:9pt;}
+    .resumen{width:100%;border-collapse:collapse;margin-top:7px;}
+    .resumen td{border:1px solid #000;padding:3px 8px;font-size:9pt;}
+    .desc-col{width:70%;text-align:right;padding-right:12px;}
+    .val-col{text-align:right;font-weight:bold;width:30%;}
+    .bg-blue{background:#dbe5f1;font-weight:bold;}
+    .bg-total{background:#1a1410;color:#fff;font-weight:bold;font-size:10pt;}
+    .firma-p1{margin-top:18px;font-size:9pt;}
+    .footer-code{text-align:center;font-size:7.5pt;color:#555;margin-top:14px;border-top:1px solid #ccc;padding-top:4px;}
+    .p2-outer{border:2.5px solid #000;padding:18px 22px;max-width:460px;margin:0 auto;}
+    .p2-logo{text-align:center;margin-bottom:8px;}
+    .p2-logo-text{font-size:8.5pt;font-weight:bold;line-height:1.5;}
+    .p2-admon{text-align:center;font-weight:bold;font-size:11pt;line-height:1.8;margin-bottom:10px;}
+    .p2-tipo-lic{text-align:center;font-weight:bold;font-size:10.5pt;text-decoration:underline;margin-bottom:6px;}
+    .p2-cuenta{text-align:center;font-weight:bold;font-size:10pt;margin-bottom:14px;}
+    .p2-body{font-size:9.5pt;line-height:1.9;margin-bottom:10px;text-align:center;font-weight:bold;}
+    .p2-debe{text-align:center;font-weight:bold;margin:8px 0;}
+    .p2-muni{text-align:center;margin:4px 0;font-weight:bold;font-size:9.5pt;}
+    .p2-valor-num{text-align:center;font-weight:bold;font-size:11pt;margin:10px 0 4px;}
+    .p2-valor-letras{text-align:center;font-size:9pt;margin-bottom:12px;font-weight:bold;text-decoration:underline;}
+    .p2-conceptos{width:100%;border-collapse:collapse;margin:8px 0;}
+    .p2-conceptos td{padding:3px 6px;font-size:9.5pt;}
+    .p2-conceptos td:last-child{text-align:right;font-weight:bold;}
+    .p2-firma{margin-top:18px;font-size:9pt;font-weight:bold;}
+    .p2-valid{font-size:8.5pt;margin-top:3px;}
+  </style></head><body>
+
+  <!-- PÁGINA 1 -->
+  <div class="pag1">
+    <table class="membrete">
+      <tr>
+        <td class="logo-cell" rowspan="4">
+          <img src="data:image/png;base64,${ESCUDO_B64}" style="width:65px;height:auto;" alt="Escudo">
+          <div class="logo-text">Municipio De<br>El Santuario</div>
+        </td>
+        <td class="titulo-cell" rowspan="4">
+          FORMATO ÚNICO<br>
+          LIQUIDACIÓN DE IMPUESTO POR ACTUACIONES URBANÍSTICAS<br>
+          SECRETARIA DE PLANEACIÓN Y VIVIENDA<br>
+          UNIDAD DE CONTROL URBANISITICO
+        </td>
+        <td class="codigo-cell">Código: F-CU 033</td>
+      </tr>
+      <tr><td class="codigo-cell">Versión: 0.0</td></tr>
+      <tr><td class="codigo-cell">Fecha: ${t.fecha}</td></tr>
+      <tr><td class="codigo-cell">Página: 1 de 2</td></tr>
+    </table>
+
+    <div class="dato-box" style="margin-top:8px;">Municipio El Santuario – Antioquia, Fecha: <b>${fL}</b></div>
+    <div class="dato-box">
+      <b>Nombre:</b> ${t.nombre}&nbsp;&nbsp;
+      <b>Cédula:</b> ${t.cedula}<br>
+      <b>Dirección:</b> ${t.direccion} &nbsp;|&nbsp; <b>Barrio/Vereda:</b> ${t.barrio}<br>
+      <b>Radicado N°:</b> ${t.radicado} &nbsp;|&nbsp; <b>Modalidad:</b> ${t.modalidad}
+    </div>
+
+    <div class="liq-section-title">${t.tipoLic.toUpperCase()}:</div>
+    ${itemsHTML}
+    ${formulaHTML}
+
+    <div class="stamp-section">
+      <b>ESTAMPILLA PROCULTURA (2%)</b>:&nbsp;
+      ${fmt(data.subtotal)} × 2% = <b>${fmt(data.stamp)}</b>
+    </div>
+
+    <table class="resumen">
+      <tr><td class="desc-col bg-blue">SUBTOTAL IMPUESTO</td><td class="val-col bg-blue">${fmt(data.subtotal)}</td></tr>
+      <tr><td class="desc-col bg-blue">ESTAMPILLA PROCULTURA + SUBTOTAL</td><td class="val-col bg-blue">${fmt(data.subtotal+data.stamp)}</td></tr>
+      <tr><td class="desc-col">PAGO POR RADICACIÓN REFERENCIA</td><td class="val-col">${data.radChecked?'- '+fmt(data.descRad):'$0'}</td></tr>
+      <tr><td class="desc-col bg-total">VALOR POR PAGAR</td><td class="val-col bg-total">${fmt(data.total)}</td></tr>
+    </table>
+
+    ${data.nota?`<p style="font-size:7.5pt;color:#555;margin-top:6px;font-style:italic;">${data.nota}</p>`:''}
+
+    <div class="firma-p1" style="margin-top:22px;">
+      <b>${t.secretario}</b><br>
+      <span style="font-weight:normal;">Secretario de Planeación y Vivienda</span>
+    </div>
+    <div class="footer-code">F-CU 033 V. 0.0 Diciembre /2021</div>
+  </div>
+
+  <!-- PÁGINA 2 -->
+  <div class="pag2">
+    <div class="p2-outer">
+      <div class="p2-logo">
+        <img src="data:image/png;base64,${ESCUDO_B64}" style="width:60px;height:auto;" alt="Escudo">
+        <div class="p2-logo-text">Municipio De<br>El Santuario</div>
+      </div>
+      <div class="p2-admon">ADMINISTRACIÓN MUNICIPAL<br>SECRETARIA DE PLANEACIÓN Y VIVIENDA</div>
+      <div class="p2-tipo-lic">${t.tipoLic.toUpperCase()} ${t.modalidad.toUpperCase()}</div>
+      <div class="p2-cuenta">CUENTA DE COBRO NÚMERO ${t.radicado}</div>
+      <div class="p2-body">EL SEÑOR<br>${t.nombre.toUpperCase()}<br>
+        <span style="font-weight:normal">Identificado con cédula de ciudadanía No. ${t.cedula}</span>
+      </div>
+      <div class="p2-debe">DEBE A:</div>
+      <div class="p2-muni">EL MUNICIPIO DE EL SANTUARIO – ANTIOQUIA</div>
+      <div class="p2-muni">IDENTIFICADO CON NIT: &nbsp;890 983 813-8</div>
+      <div class="p2-valor-num">EL VALOR DE: ${fmt(data.total)}</div>
+      <div class="p2-valor-letras">${valorLetras(data.total)}</div>
+      <div style="font-size:9.5pt;margin-bottom:6px;">Por conceptos de:</div>
+      <table class="p2-conceptos">
+        <tr><td>Impuesto de DELINEACION</td><td>${fmt(data.subtotal)}</td></tr>
+        <tr><td>ESTAMPILLA PROCULTURA</td><td>${fmt(data.stamp)}</td></tr>
+        ${data.radChecked?`<tr><td>DESCUENTO PAGO RADICACIÓN</td><td>- ${fmt(data.descRad)}</td></tr>`:''}
+      </table>
+      <div class="p2-firma" style="margin-top:22px;">${t.secretario}</div>
+      <div class="p2-firma">SECRETARIO DE PLANEACIÓN Y VIVIENDA</div>
+      <div class="p2-valid">${fL} – VALIDO POR DOS MESES</div>
+    </div>
+    <div class="footer-code">F-CU 033 V. 0.0 Diciembre /2021</div>
+  </div>
+  
+<script>
+if('serviceWorker' in navigator){
+  window.addEventListener('load', ()=>{
+    navigator.serviceWorker.register('sw.js')
+      .then(reg=>console.log('SW registrado:', reg.scope))
+      .catch(err=>console.log('SW error:', err));
+  });
+}
+</script>
+</body></html>`;
+}
+
+/* ── EXPORTAR WORD ── */
+function exportarWord(key){
+  const html=buildExportHTML(key);
+  if(!html) return;
+  const t=getTitular();
+  // Word abre perfectamente archivos HTML con esta cabecera MIME
+  const blob=new Blob(['﻿'+html],{type:'application/msword'});
+  const url=URL.createObjectURL(blob);
+  const a=document.createElement('a');
+  a.href=url;
+  a.download='Liquidacion_'+t.radicado+'_'+key+'.doc';
+  document.body.appendChild(a);
+  a.click();
+  document.body.removeChild(a);
+  setTimeout(()=>URL.revokeObjectURL(url),1000);
+}
+
+/* ── EXPORTAR PDF ── */
+function exportarPDF(key){
+  const data=store['res_'+key]; if(!data) return;
+  const t=getTitular();
+  const html=buildExportHTML(key);
+  if(!html) return;
+
+  // Abrir en ventana nueva y hacer print-to-PDF con dialog
+  const win=window.open('','_blank','width=900,height=700');
+  win.document.write(html);
+  win.document.close();
+  win.focus();
+  // Pequeño delay para que cargue la imagen antes de imprimir
+  setTimeout(()=>{
+    win.print();
+    // Cerrar la ventana después de imprimir (el usuario puede cancelar)
+    win.onafterprint=()=>win.close();
+  },800);
+}
+
+/* Fecha hoy */
+document.getElementById('t_fecha').value=new Date().toISOString().slice(0,10);
+</script>
+
+<script>
+if('serviceWorker' in navigator){
+  window.addEventListener('load', ()=>{
+    navigator.serviceWorker.register('sw.js')
+      .then(reg=>console.log('SW registrado:', reg.scope))
+      .catch(err=>console.log('SW error:', err));
+  });
+}
+</script>
+</body>
+</html>
